@@ -1,2 +1,9 @@
-# NLP
-NLP RAG project
+# NLP RAG project
+
+1. ANKITA TODO:
+
+
+2. KHYATI TODO:
+
+
+3. RAJ TODO: 
